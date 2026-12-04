@@ -1,6 +1,6 @@
 # AimRoute examples
 
-Small, runnable examples for [AimRoute](https://aimroute.ai): one OpenAI-compatible API and one key for
+Small, runnable examples for [AimRoute](https://aimroute.ai): one API and one key, in the OpenAI and Anthropic formats, for
 GPT, Claude, Gemini, Grok and Mistral models.
 
 - Base URL: `https://api.aimroute.ai/v1`
