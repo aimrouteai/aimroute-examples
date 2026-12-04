@@ -1,0 +1,11 @@
+{
+  "name": "aimroute-examples-typescript",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "openai": "^5.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}
