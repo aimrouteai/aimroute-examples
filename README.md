@@ -1,7 +1,7 @@
 # AimRoute examples
 
 Small, runnable examples for [AimRoute](https://aimroute.ai): one API and one key, in the OpenAI and Anthropic formats, for
-GPT, Claude, Gemini, Grok and Mistral models.
+GPT, Claude, Gemini and more.
 
 - Base URL: `https://api.aimroute.ai/v1`
 - Model ids look like `openai/gpt-4o-mini` or `anthropic/claude-haiku-4-5`; the full list is on
